@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">Tourism place image unavailable</title>
+  <rect width="800" height="500" fill="#d9eee5"/>
+  <circle cx="400" cy="190" r="78" fill="#f59e0b"/>
+  <path d="M180 390L315 245l92 94 73-72 140 123z" fill="#176b50"/>
+  <text x="400" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#174f3d">Image not available</text>
+</svg>
